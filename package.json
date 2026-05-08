@@ -1,0 +1,21 @@
+{
+  "name": "japan-admin-mcp",
+  "version": "1.0.0",
+  "description": "Cloudflare Worker MCP implementation for Japan Admin Mcp",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.1.1",
+    "@mcp-factory/runtime": "*",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20240405.0",
+    "typescript": "^5.3.3",
+    "wrangler": "^3.50.0"
+  }
+}
